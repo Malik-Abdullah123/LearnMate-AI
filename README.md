@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LearnMate AI — YouTube & PDF Learning Assistant
 
 A beginner-friendly RAG application for asking questions about YouTube transcripts and PDF files. Backend: FastAPI, LangChain, OpenAI embeddings/chat model, FAISS. Chat messages are stored in SQLite.
@@ -39,3 +40,6 @@ A beginner-friendly RAG application for asking questions about YouTube transcrip
 - No authentication or per-user access control; do not deploy publicly as-is.
 - Chat titles are currently generic. Add title generation, streaming, delete/rename, and document management as future improvements.
 - The included web UI is intentionally lightweight and uses plain HTML/CSS/JS; no Node build is required.
+=======
+# LearnMate-AI
+>>>>>>> 209d609e9f3c60b5b25a1f1195d23fc7f25cc079
